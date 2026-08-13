@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book a RestroOS demo | Restaurant, shop, or service business</title>
+    <meta name="description" content="Book a 15-minute RestroOS demo. Tell us if you run a restaurant, shop, or service business. We show the matching product and follow up with an INR quote.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#eb5e28">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://restroos.app/demo">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="site-header-wrapper">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="RestroOS home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span class="brand-meta">RestroOS <small>Business OS</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="restaurants.html">Restaurants</a>
+          <a href="billing.html">Shops</a>
+          <a href="services.html">Services</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="compare.html">Compare</a>
+        </nav>
+        <a class="header-cta button button-primary" style="min-height: 40px; padding: 8px 16px; border:0; font-size:13px;" href="demo.html" aria-current="page">Book a demo</a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open menu"><span></span></button>
+      </header>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="restaurants.html">Restaurants</a>
+      <a href="billing.html">Shops</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="compare.html">Compare</a>
+      <a href="demo.html" aria-current="page">Book a demo</a>
+    </nav>
+
+    <main>
+      <section class="plain-section">
+        <div class="wrap form-layout">
+          <div>
+            <p class="eyebrow">Book a demo</p>
+            <h1>Tell us what you run. We will show that product.</h1>
+            <p class="lede">Fifteen minutes. No slideshow of features you will never use. Share a WhatsApp number so we can confirm the slot.</p>
+            <p class="lede">Prefer email? Write to <a href="mailto:hello@restroos.app?subject=RestroOS%20demo%20request"><strong>hello@restroos.app</strong></a>.</p>
+            <a class="button button-ghost" hidden data-whatsapp="Hi, I would like a RestroOS demo.">Message on WhatsApp</a>
+          </div>
+
+          <form class="demo-form" data-demo-form>
+            <label>
+              Your name
+              <input name="name" type="text" autocomplete="name" required>
+            </label>
+            <label>
+              WhatsApp / phone
+              <input name="phone" type="tel" autocomplete="tel" required>
+            </label>
+            <label>
+              City
+              <input name="city" type="text" autocomplete="address-level2" required>
+            </label>
+            <label>
+              What do you run?
+              <select name="type" required>
+                <option value="" disabled selected>Select one</option>
+                <option value="Restaurant">Restaurant / cafe</option>
+                <option value="Shop">Shop / retail / kirana</option>
+                <option value="Salon">Salon / beauty</option>
+                <option value="Repair">Repair / local service</option>
+                <option value="Agency">Freelancer / agency</option>
+                <option value="Other">Other</option>
+              </select>
+            </label>
+            <label>
+              Anything we should know
+              <textarea name="message" placeholder="Number of tables, counters, or staff…"></textarea>
+            </label>
+            <button class="button button-primary" type="submit">Open demo request <span aria-hidden="true">→</span></button>
+            <p class="form-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">R</span><span>RestroOS</span></a>
+          <p class="lede" style="margin-top:16px">Operating systems for restaurants, shops, and local businesses.</p>
+        </div>
+        <div>
+          <h3>Products</h3>
+          <ul>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="billing.html">Shop billing</a></li>
+            <li><a href="services.html">Service businesses</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="demo.html">Book a demo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@restroos.app">hello@restroos.app</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>© <span data-year></span> RestroOS</p>
+        <p>Priced in INR. Built for Indian small businesses.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

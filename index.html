@@ -3,15 +3,16 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="RestroOS gives independent restaurants QR ordering, live kitchen workflows, menu management, and order visibility in one calm operating system.">
+    <title>RestroOS | Operating systems for restaurants, shops, and local businesses</title>
+    <meta name="description" content="RestroOS is a family of operating systems for Indian small businesses: QR restaurant operations, GST shop billing with offline POS, and CRM for salons, repair shops, and service teams.">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#eb5e28">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="RestroOS | Restaurant operations that move with service">
-    <meta property="og:description" content="QR ordering, kitchen visibility, and restaurant operations in one focused platform.">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=2000&amp;q=85">
+    <meta property="og:title" content="RestroOS | Restaurant, shop, and service operating systems">
+    <meta property="og:description" content="Run the floor, the counter, and the customer book without Excel or WhatsApp chaos.">
     <meta name="twitter:card" content="summary_large_image">
-    <title>RestroOS | Restaurant operations that move with service</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="canonical" href="https://restroos.app/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -19,127 +20,203 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
+        "@type": "Organization",
         "name": "RestroOS",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "description": "Restaurant operating software for QR ordering, kitchen workflows, menu management, and live order visibility."
+        "url": "https://restroos.app/",
+        "email": "hello@restroos.app",
+        "description": "Operating systems for restaurants, retail shops, and local service businesses in India.",
+        "makesOffer": [
+          { "@type": "SoftwareApplication", "name": "RestroOS", "applicationCategory": "BusinessApplication", "operatingSystem": "Web" },
+          { "@type": "SoftwareApplication", "name": "RestroOS Billing", "applicationCategory": "BusinessApplication", "operatingSystem": "Web" },
+          { "@type": "SoftwareApplication", "name": "RestroOS Business", "applicationCategory": "BusinessApplication", "operatingSystem": "Web" }
+        ]
       }
     </script>
   </head>
   <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="RestroOS home">
-        <span class="brand-mark" aria-hidden="true">R</span>
-        <span>RestroOS</span>
-      </a>
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#product">Product</a>
-        <a href="#workflow">How it works</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <a class="header-cta" href="#contact">Request a demo</a>
-    </header>
+    <div class="site-header-wrapper">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="RestroOS home">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span class="brand-meta">RestroOS <small>Business OS</small></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="restaurants.html">Restaurants</a>
+          <a href="billing.html">Shops</a>
+          <a href="services.html">Services</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="compare.html">Compare</a>
+        </nav>
+        <a class="header-cta button button-primary" style="min-height: 40px; padding: 8px 16px; border:0; font-size:13px;" href="demo.html">Book a demo</a>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open menu"><span></span></button>
+      </header>
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="restaurants.html">Restaurants</a>
+      <a href="billing.html">Shops</a>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="compare.html">Compare</a>
+      <a href="demo.html">Book a demo</a>
+    </nav>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-image" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&amp;fit=crop&amp;w=2000&amp;q=85" alt="Restaurant team using QR ordering and a kitchen display system">
-        <div class="hero-shade"></div>
-        <div class="hero-content wrap">
-          <p class="eyebrow light">Restaurant operating system</p>
-          <h1 id="hero-title">Service moves fast. Your systems should keep up.</h1>
-          <p class="hero-copy">RestroOS brings QR ordering, menu control, live kitchen queues, and order history into one focused workspace for independent restaurants.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Request a demo <span aria-hidden="true">→</span></a>
-            <a class="button button-quiet" href="#workflow">Explore the workflow</a>
+    <main>
+      <section class="hero-home">
+        <div class="wrap hero-home-grid">
+          <div>
+            <p class="eyebrow">Operating systems for Indian small businesses</p>
+            <h1>The floor, the counter, and the customer book — without the chaos.</h1>
+            <p class="hero-copy">Three focused products. Restaurant operations, GST shop billing, and service-business CRM. Start with the one you need. Same company, same setup call.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="demo.html">Book a 15-min demo <span aria-hidden="true">→</span></a>
+              <a class="button button-ghost" href="#products">Choose your product</a>
+            </div>
           </div>
+          <img src="assets/home-hero.png" alt="Small business scenes" class="hero-photo" />
         </div>
       </section>
 
-      <section class="proof-band" aria-label="Product outcomes">
+      <section class="picker-section wrap" id="products">
+        <div class="picker-grid">
+          <a class="picker-card" href="restaurants.html">
+            <p class="picker-kicker">Restaurants</p>
+            <h2>RestroOS</h2>
+            <p>QR table ordering, a live kitchen queue, and menu control for independent restaurants. Guests order from their phone. No app download.</p>
+            <span>See restaurant OS →</span>
+          </a>
+          <a class="picker-card" href="billing.html">
+            <p class="picker-kicker">Shops &amp; retail</p>
+            <h2>Billing</h2>
+            <p>Fast POS, GST invoices, barcode inventory, and customer ledgers. Built to keep billing when the internet drops, then sync.</p>
+            <span>See shop billing →</span>
+          </a>
+          <a class="picker-card" href="services.html">
+            <p class="picker-kicker">Salons, repair, agencies</p>
+            <h2>Business OS</h2>
+            <p>Leads, follow-ups, bookings, invoices, and UPI collections in one workspace. An action dashboard instead of a wall of charts.</p>
+            <span>See service OS →</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="proof-band" aria-label="What you can run">
         <div class="wrap proof-grid">
-          <p><strong>QR first</strong><span>Guests order from the table in seconds.</span></p>
-          <p><strong>Kitchen ready</strong><span>Every active order has a clear next action.</span></p>
-          <p><strong>Built for teams</strong><span>Owners, managers, and kitchen staff stay aligned.</span></p>
+          <p><strong>QR ordering</strong><span>Guests scan the table and order in the browser.</span></p>
+          <p><strong>GST-ready POS</strong><span>CGST/SGST slabs, HSN, and printed tax invoices.</span></p>
+          <p><strong>Works offline</strong><span>Shop billing continues when the line drops.</span></p>
+          <p><strong>Money to collect</strong><span>See unpaid invoices and due follow-ups first.</span></p>
         </div>
       </section>
 
-      <section class="product-section wrap" id="product" aria-labelledby="product-title">
+      <section class="product-section wrap">
         <div class="section-intro">
-          <p class="eyebrow">One connected shift</p>
-          <h2 id="product-title">A quieter way to run the floor.</h2>
-          <p>Remove the handoffs and guesswork between tables, the kitchen, and the back office. RestroOS is designed around the rhythm of real service.</p>
+          <p class="eyebrow">One company, three products</p>
+          <h2>Do not buy a platform you will not use. Start with the job you have today.</h2>
+          <p>These products do not pretend to be one login yet. They are focused tools for restaurants, shops, and service businesses — sold and supported together.</p>
         </div>
         <div class="feature-grid">
           <article class="feature">
-            <span class="feature-number">01</span>
-            <h3>Table QR ordering</h3>
-            <p>Give each table its own QR code. Guests browse a live menu, add items, and keep track of their order without waiting for a paper bill.</p>
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            <h3>Replace shouting and paper menus</h3>
+            <p>Restaurants get table QR codes, a kitchen queue, live menu updates, staff access, and printable posters.</p>
           </article>
           <article class="feature">
-            <span class="feature-number">02</span>
-            <h3>Kitchen that sees the next move</h3>
-            <p>Incoming orders arrive in a purpose-built queue, organized by status so the kitchen can focus on preparing, not translating tickets.</p>
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            <h3>Replace the calculator and the notebook</h3>
+            <p>Shops get barcode POS, stock alerts, GST invoices, and sales reports without leaving the counter.</p>
           </article>
           <article class="feature">
-            <span class="feature-number">03</span>
-            <h3>Menu control without the fuss</h3>
-            <p>Update prices, stock status, categories, and table names from one place. Changes are reflected in the guest menu immediately.</p>
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <h3>Replace WhatsApp follow-ups that vanish</h3>
+            <p>Service teams get a pipeline, bookings, invoices, and a today view of money still to collect.</p>
           </article>
         </div>
       </section>
 
-      <section class="workflow-section" id="workflow" aria-labelledby="workflow-title">
+      <section class="workflow-section">
         <div class="wrap workflow-layout">
-          <div class="section-intro workflow-copy">
-            <p class="eyebrow">From scan to service</p>
-            <h2 id="workflow-title">The whole shift, in one line of sight.</h2>
-            <p>RestroOS keeps the guest experience light while giving staff exactly the information they need at the right moment.</p>
+          <div class="section-intro">
+            <p class="eyebrow">How a demo works</p>
+            <h2>Fifteen minutes. Your business type. A clear next step.</h2>
+            <p>Tell us whether you run a restaurant, a shop, or a service business. We show the matching product, not a generic slideshow.</p>
           </div>
           <ol class="workflow-list">
-            <li><span>1</span><div><h3>Guests scan and order</h3><p>A table-specific QR code opens a responsive, always-current menu.</p></div></li>
-            <li><span>2</span><div><h3>The kitchen receives the order</h3><p>New tickets appear in a focused queue with table, items, and status.</p></div></li>
-            <li><span>3</span><div><h3>Teams keep service moving</h3><p>Mark progress, review the order history, and make menu changes without interrupting the shift.</p></div></li>
+            <li><span>1</span><div><h3>Share how you work today</h3><p>Tables, counter billing, or bookings — we start from the current mess, not a feature list.</p></div></li>
+            <li><span>2</span><div><h3>See the product on your workflow</h3><p>QR order to kitchen, a GST bill, or a lead that becomes an invoice.</p></div></li>
+            <li><span>3</span><div><h3>Get a quote in INR</h3><p>One location or several. Pricing is discussed after the demo, not hidden in a maze of add-ons.</p></div></li>
           </ol>
         </div>
       </section>
 
-      <section class="audience-section wrap" aria-labelledby="audience-title">
+      <section class="faq-section wrap" id="faq">
         <div class="section-intro">
-          <p class="eyebrow">Made for the people on shift</p>
-          <h2 id="audience-title">Useful from the first table to the last.</h2>
+          <p class="eyebrow">Questions, answered</p>
+          <h2>Straightforward by design.</h2>
         </div>
-        <div class="audience-grid">
-          <article><p class="audience-label">Owners</p><h3>See the operation, not just the outcome.</h3><p>Keep menus, tables, staff access, and order history organized without chasing updates.</p></article>
-          <article><p class="audience-label">Kitchen teams</p><h3>Stay focused on food, not follow-ups.</h3><p>Use a queue built for pace, clarity, and the reality of peak service.</p></article>
-          <article><p class="audience-label">Guests</p><h3>Order on their terms.</h3><p>Browse, select, and check an order from their own phone with no app download.</p></article>
-        </div>
-      </section>
-
-      <section class="faq-section wrap" id="faq" aria-labelledby="faq-title">
-        <div class="section-intro"><p class="eyebrow">Questions, answered</p><h2 id="faq-title">Straightforward by design.</h2></div>
         <div class="faq-list">
-          <details><summary>Do guests need to download an app?</summary><p>No. They scan a table QR code and order in their phone browser.</p></details>
-          <details><summary>Can we update a menu during service?</summary><p>Yes. Owners can update categories, availability, and item details from Menu Management.</p></details>
-          <details><summary>Does RestroOS work on kitchen tablets?</summary><p>Yes. The kitchen queue is built as a responsive web experience for the devices your team already uses.</p></details>
+          <details open>
+            <summary>Is this one app or three?</summary>
+            <p>Three products from one company. RestroOS for restaurants, Billing for shops, Business OS for service businesses. Start with one. We do not force a bundle you do not need.</p>
+          </details>
+          <details>
+            <summary>Do guests or customers need to download an app?</summary>
+            <p>No. Restaurant guests scan a QR code and order in the phone browser. Shop and service tools run in the browser on the devices you already have.</p>
+          </details>
+          <details>
+            <summary>Does billing work without internet?</summary>
+            <p>Shop billing is built to keep going offline and sync when the connection returns. Restaurant QR ordering and Business OS need a connection for live updates.</p>
+          </details>
+          <details>
+            <summary>Is it built for India?</summary>
+            <p>Yes. GSTIN, GST slabs, HSN, INR, UPI as a payment method, and India timezones are first-class — not an afterthought.</p>
+          </details>
         </div>
       </section>
 
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <section class="contact-section">
         <div class="wrap contact-layout">
           <div>
-            <p class="eyebrow light">Bring calm to the next shift</p>
-            <h2 id="contact-title">Ready to see RestroOS in your restaurant?</h2>
+            <p class="eyebrow light">See it on your shift</p>
+            <h2>Ready to run a quieter restaurant, shop, or service desk?</h2>
           </div>
-          <a class="button button-primary" href="mailto:hello@restroos.app?subject=RestroOS%20demo%20request">Request a demo <span aria-hidden="true">→</span></a>
+          <a class="button button-primary" href="demo.html">Book a demo <span aria-hidden="true">→</span></a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer wrap">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">R</span><span>RestroOS</span></a>
-      <p>Restaurant operations, made clearer.</p>
-      <p class="footer-note">© <span id="year"></span> RestroOS</p>
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">R</span><span>RestroOS</span></a>
+          <p class="lede" style="margin-top:16px">Operating systems for restaurants, shops, and local businesses.</p>
+        </div>
+        <div>
+          <h3>Products</h3>
+          <ul>
+            <li><a href="restaurants.html">Restaurants</a></li>
+            <li><a href="billing.html">Shop billing</a></li>
+            <li><a href="services.html">Service businesses</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="compare.html">Compare</a></li>
+            <li><a href="demo.html">Book a demo</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@restroos.app">hello@restroos.app</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>© <span data-year></span> RestroOS</p>
+        <p>Priced in INR. Built for Indian small businesses.</p>
+      </div>
     </footer>
     <script src="script.js"></script>
   </body>
