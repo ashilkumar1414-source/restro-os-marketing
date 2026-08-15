@@ -42,7 +42,10 @@
           <a href="pricing.html">Pricing</a>
           <a href="compare.html">Compare</a>
         </nav>
-        <a class="header-cta button button-primary" style="min-height: 40px; padding: 8px 16px; border:0; font-size:13px;" href="demo.html">Book a demo</a>
+        <div class="header-actions">
+          <a class="button button-ghost" href="https://restro-os.web.app/" target="_blank" rel="noopener noreferrer">Launch App</a>
+          <a class="header-cta button button-primary" href="demo.html">Book a demo</a>
+        </div>
         <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open menu"><span></span></button>
       </header>
     </div>
@@ -52,6 +55,7 @@
       <a href="services.html">Services</a>
       <a href="pricing.html">Pricing</a>
       <a href="compare.html">Compare</a>
+      <a href="https://restro-os.web.app/" target="_blank" rel="noopener noreferrer">Launch App</a>
       <a href="demo.html">Book a demo</a>
     </nav>
 
@@ -67,7 +71,10 @@
               <a class="button button-ghost" href="#workflow">See the counter flow</a>
             </div>
           </div>
-          <img src="assets/shop-hero.png" alt="Shop owner billing at the counter" class="hero-photo" />
+          <picture>
+            <source srcset="assets/shop-hero.webp" type="image/webp" />
+            <img src="assets/shop-hero.png" alt="Shop owner billing at the counter" class="hero-photo"  loading="lazy" decoding="async" />
+          </picture>
         </div>
       </section>
 
@@ -93,7 +100,10 @@
             <p>Add items from search, adjust quantities, apply the bill, and take cash, card, or UPI. A modern billing system designed for speed at peak hours, so the line keeps moving and you can keep your stock accurate.</p>
           </div>
           <div class="showcase-image-wrap">
-            <img src="assets/billing-pos.png" alt="POS billing system and receipt printer" class="showcase-photo" />
+            <picture>
+            <source srcset="assets/billing-pos.webp" type="image/webp" />
+            <img src="assets/billing-pos.png" alt="POS billing system and receipt printer" class="showcase-photo"  loading="lazy" decoding="async" />
+          </picture>
           </div>
         </div>
 
@@ -224,7 +234,7 @@
       </div>
       <div class="footer-copy">
         <p>© <span data-year></span> RestroOS</p>
-        <p>Priced in INR. Built for Indian small businesses.</p>
+        <p>Built for independent businesses, wherever they are.</p>
       </div>
     </footer>
     <script src="script.js"></script>
